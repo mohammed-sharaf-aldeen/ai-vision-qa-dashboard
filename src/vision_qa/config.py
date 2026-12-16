@@ -1,0 +1,8 @@
+"""Default settings for the classical surface-defect detector."""
+
+BLUR_KERNEL_SIZE = 5
+BACKGROUND_SIGMA = 15.0
+THRESHOLD_VALUE = 12
+MIN_CONTOUR_AREA = 25.0
+MORPHOLOGY_KERNEL_SIZE = 3
+SCRATCH_ASPECT_RATIO = 3.0
